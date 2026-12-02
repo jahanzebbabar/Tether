@@ -1,59 +1,63 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T00:00:00Z",
+  "generatedAt": "2026-12-02T21:30:00Z",
   "title": "Design System: Tether",
   "extensions": {
     "colorMeta": {
-      "accent": { "role": "primary", "displayName": "Mustard Ochre", "canonical": "#b08a2e", "tonalRamp": ["#3a2d0e", "#5c4817", "#836721", "#b08a2e", "#c9a756", "#dcc489", "#efe4c8", "#f8f3e6"] },
-      "accent-soft": { "role": "primary", "displayName": "Ochre Wash", "canonical": "#efe4c8", "tonalRamp": ["#3a2d0e", "#5c4817", "#836721", "#b08a2e", "#c9a756", "#dcc489", "#efe4c8", "#f8f3e6"] },
-      "paper": { "role": "neutral", "displayName": "Warm Paper", "canonical": "#faf9f6", "tonalRamp": ["#1d1c1a", "#3a3833", "#5e5a54", "#8b867d", "#cbc4b6", "#e2ddd3", "#f3f0e9", "#faf9f6"] },
-      "stock": { "role": "neutral", "displayName": "White Stock", "canonical": "#ffffff", "tonalRamp": ["#1d1c1a", "#3a3833", "#5e5a54", "#8b867d", "#cbc4b6", "#e2ddd3", "#f3f0e9", "#ffffff"] },
-      "wash": { "role": "neutral", "displayName": "Linen Wash", "canonical": "#f3f0e9", "tonalRamp": ["#1d1c1a", "#3a3833", "#5e5a54", "#8b867d", "#cbc4b6", "#e2ddd3", "#f3f0e9", "#faf9f6"] },
-      "ink": { "role": "neutral", "displayName": "Charcoal Ink", "canonical": "#141414", "tonalRamp": ["#141414", "#2b2a28", "#45433f", "#5e5a54", "#8b867d", "#cbc4b6", "#e2ddd3", "#faf9f6"] },
-      "slate": { "role": "neutral", "displayName": "Warm Slate", "canonical": "#5e5a54", "tonalRamp": ["#1d1c1a", "#3a3833", "#5e5a54", "#6f6a62", "#8b867d", "#cbc4b6", "#e2ddd3", "#faf9f6"] },
-      "line": { "role": "neutral", "displayName": "Hairline", "canonical": "#e2ddd3", "tonalRamp": ["#1d1c1a", "#3a3833", "#5e5a54", "#8b867d", "#cbc4b6", "#e2ddd3", "#ebe7df", "#faf9f6"] },
-      "line-strong": { "role": "neutral", "displayName": "Hairline Strong", "canonical": "#cbc4b6", "tonalRamp": ["#1d1c1a", "#3a3833", "#5e5a54", "#8b867d", "#cbc4b6", "#e2ddd3", "#ebe7df", "#faf9f6"] },
-      "ghost": { "role": "neutral", "displayName": "Ghost", "canonical": "#ebe7df", "tonalRamp": ["#1d1c1a", "#3a3833", "#5e5a54", "#8b867d", "#cbc4b6", "#e2ddd3", "#ebe7df", "#faf9f6"] },
-      "error": { "role": "error", "displayName": "Error Red", "canonical": "#b42318", "tonalRamp": ["#3d0c08", "#66140e", "#8f1c13", "#b42318", "#d4574d", "#e78f88", "#f4c6c2", "#fbe9e7"] }
+      "canvas": { "role": "neutral", "displayName": "Warm Alabaster", "canonical": "#faf9f6", "tonalRamp": ["#1c1917", "#292524", "#44403c", "#78716c", "#a8a29e", "#d6d3d1", "#f5f5f4", "#faf9f6"] },
+      "surface": { "role": "neutral", "displayName": "Paper White", "canonical": "#ffffff", "tonalRamp": ["#18181b", "#3f3f46", "#71717a", "#a1a1aa", "#d4d4d8", "#e4e4e7", "#f4f4f5", "#ffffff"] },
+      "ink": { "role": "neutral", "displayName": "Deep Charcoal", "canonical": "#111111", "tonalRamp": ["#111111", "#2a2a2a", "#3f3f46", "#52525b", "#71717a", "#a1a1aa", "#d4d4d8", "#f4f4f5"] },
+      "ink-hover": { "role": "neutral", "displayName": "Lifted Charcoal", "canonical": "#2a2a2a", "tonalRamp": ["#111111", "#2a2a2a", "#3f3f46", "#52525b", "#71717a", "#a1a1aa", "#d4d4d8", "#f4f4f5"] },
+      "body": { "role": "neutral", "displayName": "Slate Charcoal", "canonical": "#3f3f46", "tonalRamp": ["#09090b", "#18181b", "#27272a", "#3f3f46", "#52525b", "#a1a1aa", "#e4e4e7", "#fafafa"] },
+      "meta": { "role": "neutral", "displayName": "Warm Graphite", "canonical": "#52525b", "tonalRamp": ["#09090b", "#18181b", "#27272a", "#3f3f46", "#52525b", "#a1a1aa", "#e4e4e7", "#fafafa"] },
+      "hairline": { "role": "neutral", "displayName": "Hairline Grey", "canonical": "#e4e4e7", "tonalRamp": ["#18181b", "#3f3f46", "#71717a", "#a1a1aa", "#c4c4c9", "#d4d4d8", "#e4e4e7", "#f4f4f5"] },
+      "hairline-strong": { "role": "neutral", "displayName": "Pencil Grey", "canonical": "#c4c4c9", "tonalRamp": ["#18181b", "#3f3f46", "#71717a", "#a1a1aa", "#c4c4c9", "#d4d4d8", "#e4e4e7", "#f4f4f5"] },
+      "cobalt": { "role": "primary", "displayName": "Deep Cobalt", "canonical": "#1d4ed8", "tonalRamp": ["#172554", "#1e3a8a", "#1e40af", "#1d4ed8", "#2563eb", "#3b82f6", "#93c5fd", "#dbeafe"] },
+      "cobalt-hover": { "role": "primary", "displayName": "Night Cobalt", "canonical": "#1e40af", "tonalRamp": ["#172554", "#1e3a8a", "#1e40af", "#1d4ed8", "#2563eb", "#3b82f6", "#93c5fd", "#dbeafe"] },
+      "cobalt-soft": { "role": "primary", "displayName": "Cobalt Mist", "canonical": "#dbe4fb", "tonalRamp": ["#172554", "#1e3a8a", "#1e40af", "#1d4ed8", "#2563eb", "#93c5fd", "#bfdbfe", "#dbe4fb"] },
+      "amber": { "role": "secondary", "displayName": "Scarcity Amber", "canonical": "#d97706", "tonalRamp": ["#451a03", "#78350f", "#92400e", "#b45309", "#d97706", "#f59e0b", "#fde68a", "#fef3c7"] },
+      "amber-soft": { "role": "secondary", "displayName": "Amber Wash", "canonical": "#fef3c7", "tonalRamp": ["#451a03", "#78350f", "#92400e", "#b45309", "#d97706", "#f59e0b", "#fde68a", "#fef3c7"] },
+      "amber-ink": { "role": "secondary", "displayName": "Amber Ink", "canonical": "#92400e", "tonalRamp": ["#451a03", "#78350f", "#92400e", "#b45309", "#d97706", "#f59e0b", "#fde68a", "#fef3c7"] },
+      "on-dark": { "role": "neutral", "displayName": "On-dark Alabaster", "canonical": "#faf9f6", "tonalRamp": ["#1c1917", "#292524", "#44403c", "#78716c", "#a8a29e", "#d6d3d1", "#f5f5f4", "#faf9f6"] },
+      "on-dark-body": { "role": "neutral", "displayName": "On-dark Mist", "canonical": "#d4d4d8", "tonalRamp": ["#09090b", "#27272a", "#3f3f46", "#71717a", "#a1a1aa", "#d4d4d8", "#e4e4e7", "#fafafa"] },
+      "on-dark-line": { "role": "neutral", "displayName": "On-dark Rule", "canonical": "#3f3f46", "tonalRamp": ["#09090b", "#18181b", "#27272a", "#3f3f46", "#52525b", "#a1a1aa", "#e4e4e7", "#fafafa"] },
+      "error": { "role": "neutral", "displayName": "Brick Red", "canonical": "#b42318", "tonalRamp": ["#450a0a", "#7f1d1d", "#991b1b", "#b42318", "#dc2626", "#f87171", "#fecaca", "#fee2e2"] }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "Hero headline only." },
-      "headline": { "displayName": "Headline", "purpose": "Section headings." },
-      "headline-sm": { "displayName": "Headline Small", "purpose": "Waitlist band heading." },
-      "numeral": { "displayName": "Numeral", "purpose": "Event-row day of month, mobile; tabular." },
-      "numeral-lg": { "displayName": "Numeral Large", "purpose": "Event-row day of month from md up." },
-      "title-lg": { "displayName": "Title Large", "purpose": "Student and company column headings, mobile." },
-      "title-xl": { "displayName": "Title Large (sm+)", "purpose": "Student and company column headings from sm up." },
-      "dialog-title": { "displayName": "Dialog Title", "purpose": "Dialog headings: 26px form state, 28px confirmation; 28px also sets the printed seat number." },
-      "title": { "displayName": "Title", "purpose": "Event row titles; 26px from sm." },
-      "title-pass": { "displayName": "Pass Title", "purpose": "Pass card titles and the printed attendee name." },
-      "title-pass-lg": { "displayName": "Pass Title (sm+)", "purpose": "Pass card titles from sm up." },
-      "wordmark": { "displayName": "Wordmark", "purpose": "The Tether wordmark beside the mark." },
-      "lead": { "displayName": "Lead", "purpose": "Hero subhead from sm up; 16px / 1.5 on mobile." },
-      "body-lg": { "displayName": "Body Large", "purpose": "Waitlist intro." },
-      "body": { "displayName": "Body", "purpose": "Section and dialog intros, inputs, success messages." },
-      "body-sm": { "displayName": "Body Small", "purpose": "Value-split definitions and dialog copy." },
-      "ui": { "displayName": "UI", "purpose": "Buttons; 15px also sets nav links (500), proof line (500) and insider names (600)." },
-      "label": { "displayName": "Label", "purpose": "Form labels, legends, filter chips; 14px 400 for event meta from sm up." },
-      "meta": { "displayName": "Meta", "purpose": "Event meta on mobile, seat counts, hints, roles, filter status, copyright." },
-      "caption": { "displayName": "Caption", "purpose": "Company tags, badge initials, printed-pass dt labels." },
-      "stub": { "displayName": "Stub", "purpose": "Uppercase tabular stub row at the foot of a pass." },
-      "strap-print": { "displayName": "Strap Print", "purpose": "Vertical TETHER lettering on the lanyard strap; aria-hidden, sm and up, never informational." }
+      "display-xl": { "displayName": "Display (md+)", "purpose": "Hero statement from md, text-7xl." },
+      "display": { "displayName": "Display", "purpose": "Hero statement on mobile (text-5xl); footer waitlist headline from sm." },
+      "headline-xl": { "displayName": "Headline XL", "purpose": "Section title from md (Upcoming sessions)." },
+      "headline-lg": { "displayName": "Headline L", "purpose": "Section title on mobile." },
+      "headline": { "displayName": "Headline", "purpose": "Students/companies split titles from sm." },
+      "headline-md": { "displayName": "Headline M", "purpose": "Footer waitlist headline on mobile; agenda day numerals." },
+      "headline-sm": { "displayName": "Headline S", "purpose": "Dialog confirmation titles." },
+      "headline-xs": { "displayName": "Headline XS", "purpose": "Dialog titles, split titles on mobile, ticket seat number." },
+      "wordmark": { "displayName": "Wordmark", "purpose": "Serif Tether wordmark with cobalt dot." },
+      "title-serif-lg": { "displayName": "Serif Title L", "purpose": "Empty-state line." },
+      "title-serif": { "displayName": "Serif Title", "purpose": "Mobile menu links, ticket event title." },
+      "title-serif-sm": { "displayName": "Serif Title S", "purpose": "Hero margin note title, split list numerals." },
+      "title-lg": { "displayName": "Title L", "purpose": "Agenda session titles from sm." },
+      "title": { "displayName": "Title", "purpose": "Agenda session titles on mobile." },
+      "lead": { "displayName": "Lead", "purpose": "Hero sub-paragraph from sm." },
+      "lead-sm": { "displayName": "Lead S", "purpose": "Hero sub-paragraph on mobile; ticket attendee name." },
+      "body": { "displayName": "Body", "purpose": "Section intros, list item heads, inputs, dialog confirmation copy." },
+      "body-sm": { "displayName": "Body S", "purpose": "Takeaways, list copy, buttons, tabs, text links." },
+      "ui": { "displayName": "UI", "purpose": "Nav links, field labels, metadata, speaker names, credibility strip." },
+      "meta": { "displayName": "Meta", "purpose": "Counts, hints, errors, scarce-seat chip." },
+      "label": { "displayName": "Label", "purpose": "Format pills, speaker initials, ticket field labels. Sentence case, never eyebrows." }
     },
     "shadows": [],
     "motion": [
-      { "name": "ease-out", "value": "cubic-bezier(0.25, 1, 0.5, 1)", "purpose": "The one easing curve (declared as both --ease-out-quart and --ease-out-expo)." },
-      { "name": "button-state", "value": "200ms ease-out; active translateY(1px)", "purpose": "Button background, colour and press." },
-      { "name": "pass-hang", "value": "0.7s ease-out, translateY(-6px) to 0", "purpose": "The hanging pass settling on its lanyard on load." },
-      { "name": "pass-print", "value": "0.9s ease-out, clip-path inset(0 0 100% 0) to inset(0) with translateY(-18px) to 0", "purpose": "The confirmation pass printing out of its slot." },
-      { "name": "dialog-in", "value": "0.32s ease-out, translateY(16px) to 0", "purpose": "Dialogs rising into place." },
-      { "name": "reduced-motion", "value": "durations 0.01ms; smooth scroll off", "purpose": "All motion collapses under prefers-reduced-motion." }
+      { "name": "ease-out-quart", "value": "cubic-bezier(0.25, 1, 0.5, 1)", "purpose": "Button colour transitions and the dialog rise." },
+      { "name": "colour-transition", "value": "200ms", "purpose": "Button, link and agenda-row background colour changes." },
+      { "name": "edge-transition", "value": "150ms", "purpose": "Agenda row 3px cobalt edge opacity, tab and nav colour changes." },
+      { "name": "dialog-in", "value": "280ms ease-out-quart; opacity 0 to 1, translateY 12px to 0", "purpose": "The only movement in the system: dialogs rising in." },
+      { "name": "reduced-motion", "value": "prefers-reduced-motion: reduce sets animation and transition durations to 0.01ms and scroll-behavior to auto", "purpose": "Respect user motion preference everywhere." }
     ],
     "breakpoints": [
       { "name": "sm", "value": "640px" },
       { "name": "md", "value": "768px" },
-      { "name": "lg", "value": "1024px" },
-      { "name": "container", "value": "78rem" }
+      { "name": "lg", "value": "1024px" }
     ]
   },
   "components": [
@@ -61,90 +65,118 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Ochre fill under charcoal text; the one next action in a region.",
+      "description": "Cobalt pill for the page's primary actions: Reserve Spot, Browse Upcoming Sessions, form submits.",
       "html": "<button class=\"ds-btn-primary\">Reserve Spot</button>",
-      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border: 1px solid var(--color-accent, #b08a2e); border-radius: 3px; background: var(--color-accent, #b08a2e); color: var(--color-ink, #141414); font-family: Archivo, ui-sans-serif, system-ui, sans-serif; font-size: 15px; font-weight: 600; line-height: 1; cursor: pointer; transition: background-color 200ms cubic-bezier(0.25,1,0.5,1), color 200ms cubic-bezier(0.25,1,0.5,1), transform 200ms cubic-bezier(0.25,1,0.5,1); } .ds-btn-primary:hover { background: var(--color-ink, #141414); border-color: var(--color-ink, #141414); color: var(--color-paper, #faf9f6); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--color-ink, #141414); outline-offset: 3px; }"
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 24px; border: none; border-radius: 9999px; background: var(--color-cobalt, #1d4ed8); color: #fff; font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; font-size: 15px; font-weight: 600; line-height: 1; cursor: pointer; transition: background-color 200ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-btn-primary:hover { background: var(--color-cobalt-hover, #1e40af); } .ds-btn-primary:focus-visible { outline: 2px solid var(--color-cobalt, #1d4ed8); outline-offset: 3px; } .ds-btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }"
     },
     {
-      "name": "Secondary Button",
+      "name": "Dark Button",
       "kind": "button",
-      "refersTo": "button-secondary",
-      "description": "Charcoal hairline outline; repeated row actions and partner actions.",
-      "html": "<button class=\"ds-btn-secondary\">Partner With Us</button>",
-      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border: 1px solid var(--color-ink, #141414); border-radius: 3px; background: transparent; color: var(--color-ink, #141414); font-family: Archivo, ui-sans-serif, system-ui, sans-serif; font-size: 15px; font-weight: 600; line-height: 1; cursor: pointer; transition: background-color 200ms cubic-bezier(0.25,1,0.5,1), color 200ms cubic-bezier(0.25,1,0.5,1), transform 200ms cubic-bezier(0.25,1,0.5,1); } .ds-btn-secondary:hover { background: var(--color-ink, #141414); color: var(--color-paper, #faf9f6); } .ds-btn-secondary:active { transform: translateY(1px); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--color-ink, #141414); outline-offset: 3px; }"
+      "refersTo": "button-dark",
+      "description": "Charcoal pill for Partner With Us, Done and the waitlist submit.",
+      "html": "<button class=\"ds-btn-dark\">Partner With Us</button>",
+      "css": ".ds-btn-dark { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 24px; border: none; border-radius: 9999px; background: var(--color-ink, #111111); color: var(--color-on-dark, #faf9f6); font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; font-size: 15px; font-weight: 600; line-height: 1; cursor: pointer; transition: background-color 200ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-btn-dark:hover { background: #2a2a2a; } .ds-btn-dark:focus-visible { outline: 2px solid var(--color-cobalt, #1d4ed8); outline-offset: 3px; }"
     },
     {
-      "name": "Text Field",
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Quiet secondary action with a charcoal hairline.",
+      "html": "<button class=\"ds-btn-outline\">See all sessions</button>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border: 1px solid rgb(17 17 17 / 0.8); border-radius: 9999px; background: transparent; color: var(--color-ink, #111111); font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; font-size: 15px; font-weight: 600; line-height: 1; cursor: pointer; transition: background-color 200ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-btn-outline:hover { background: var(--color-surface, #ffffff); } .ds-btn-outline:focus-visible { outline: 2px solid var(--color-cobalt, #1d4ed8); outline-offset: 3px; }"
+    },
+    {
+      "name": "Light Button",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Alabaster pill used only inside the charcoal companies panel.",
+      "html": "<div style=\"background:#111;padding:24px\"><button class=\"ds-btn-light\">Apply to Host</button></div>",
+      "css": ".ds-btn-light { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border: none; border-radius: 9999px; background: var(--color-on-dark, #faf9f6); color: var(--color-ink, #111111); font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; font-size: 15px; font-weight: 600; line-height: 1; cursor: pointer; transition: background-color 200ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-btn-light:hover { background: #ffffff; } .ds-btn-light:focus-visible { outline: 2px solid var(--color-on-dark, #faf9f6); outline-offset: 3px; }"
+    },
+    {
+      "name": "Input Field",
       "kind": "input",
       "refersTo": "input",
-      "description": "White stock field with a strong hairline; charcoal on focus, red on error.",
-      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Email</span><input class=\"ds-input\" placeholder=\"you@university.edu.pk\"></label>",
-      "css": ".ds-field { display: block; font-family: Archivo, ui-sans-serif, system-ui, sans-serif; color: var(--color-ink, #141414); } .ds-field-label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; } .ds-input { display: block; width: 100%; min-height: 48px; padding: 0 14px; border: 1px solid var(--color-line-strong, #cbc4b6); border-radius: 3px; background: var(--color-stock, #ffffff); color: var(--color-ink, #141414); font: inherit; font-size: 16px; transition: border-color 150ms; } .ds-input::placeholder { color: #6f6a62; } .ds-input:focus { border-color: var(--color-ink, #141414); outline: 2px solid var(--color-ink, #141414); outline-offset: 0; } .ds-input[aria-invalid=true] { border-color: var(--color-error, #b42318); outline-color: var(--color-error, #b42318); }"
+      "description": "White hairline field with a label above; charcoal ring on focus, brick red when invalid.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Full name</span><input class=\"ds-input\" placeholder=\"e.g. NUST, FAST, COMSATS\" /></label>",
+      "css": ".ds-field { display: block; font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; } .ds-field-label { display: block; margin-bottom: 8px; font-size: 14px; font-weight: 600; color: var(--color-ink, #111111); } .ds-input { display: block; width: 100%; min-height: 48px; padding: 0 14px; border: 1px solid var(--color-hairline, #e4e4e7); border-radius: 8px; background: var(--color-surface, #ffffff); color: var(--color-ink, #111111); font: inherit; font-size: 16px; transition: border-color 150ms; } .ds-input::placeholder { color: #71717a; } .ds-input:hover { border-color: #c4c4c9; } .ds-input:focus { outline: none; border-color: var(--color-ink, #111111); box-shadow: 0 0 0 1px var(--color-ink, #111111); } .ds-input[aria-invalid=true] { border-color: var(--color-error, #b42318); box-shadow: 0 0 0 1px var(--color-error, #b42318); }"
     },
     {
-      "name": "Track Filter Chip",
-      "kind": "chip",
-      "refersTo": "filter-chip",
-      "description": "Pill toggle with a track swatch; ochre when pressed.",
-      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\">All</button><button class=\"ds-chip\" aria-pressed=\"false\"><span class=\"ds-swatch ds-band-product\"></span>Product &amp; Design</button></div>",
-      "css": ".ds-chips { display: flex; gap: 8px; flex-wrap: wrap; } .ds-chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--color-line-strong, #cbc4b6); border-radius: 9999px; background: transparent; color: var(--color-ink, #141414); font-family: Archivo, ui-sans-serif, system-ui, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; transition: border-color 150ms, background-color 150ms; } .ds-chip:hover { border-color: var(--color-ink, #141414); } .ds-chip[aria-pressed=true] { background: var(--color-accent, #b08a2e); border-color: var(--color-accent, #b08a2e); } .ds-chip:focus-visible { outline: 2px solid var(--color-ink, #141414); outline-offset: 3px; } .ds-swatch { display: inline-block; width: 20px; height: 12px; border: 1px solid var(--color-line-strong, #cbc4b6); } .ds-band-product { background-color: #fff; background-image: repeating-linear-gradient(-45deg, var(--color-accent, #b08a2e) 0 1.5px, transparent 1.5px 5px); }"
-    },
-    {
-      "name": "Navigation",
+      "name": "Top Bar",
       "kind": "nav",
       "refersTo": "navigation",
-      "description": "Sticky paper header with a single hairline, wordmark, medium links and two actions.",
-      "html": "<header class=\"ds-nav\"><span class=\"ds-wordmark\"><svg viewBox=\"0 0 32 32\" width=\"28\" height=\"28\" aria-hidden=\"true\"><rect width=\"32\" height=\"32\" fill=\"#141414\"/><rect x=\"11\" y=\"4\" width=\"10\" height=\"3\" rx=\"1.5\" fill=\"#B08A2E\"/><path d=\"M8 12h16v4h-6v12h-4V16H8z\" fill=\"#FAF9F6\"/></svg>Tether</span><nav class=\"ds-nav-links\"><a href=\"#\">Events</a><a href=\"#\">For Students</a><a href=\"#\">For Companies</a></nav><a class=\"ds-nav-cta\" href=\"#\">Join Next Event</a></header>",
-      "css": ".ds-nav { display: flex; align-items: center; gap: 12px; height: 64px; padding: 0 24px; background: var(--color-paper, #faf9f6); border-bottom: 1px solid var(--color-line, #e2ddd3); font-family: Archivo, ui-sans-serif, system-ui, sans-serif; color: var(--color-ink, #141414); } .ds-wordmark { display: inline-flex; align-items: center; gap: 8px; margin-right: auto; font-size: 21px; font-weight: 600; letter-spacing: -0.025em; } .ds-nav-links { display: flex; gap: 4px; } .ds-nav-links a { padding: 8px 12px; color: inherit; font-size: 15px; font-weight: 500; text-decoration: none; text-underline-offset: 0.22em; text-decoration-thickness: 1px; } .ds-nav-links a:hover { text-decoration: underline; } .ds-nav-links a:focus-visible, .ds-nav-cta:focus-visible { outline: 2px solid var(--color-ink, #141414); outline-offset: 3px; } .ds-nav-cta { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--color-accent, #b08a2e); border-radius: 3px; background: var(--color-accent, #b08a2e); color: var(--color-ink, #141414); font-size: 15px; font-weight: 600; text-decoration: none; transition: background-color 200ms, color 200ms; } .ds-nav-cta:hover { background: var(--color-ink, #141414); border-color: var(--color-ink, #141414); color: var(--color-paper, #faf9f6); }"
+      "description": "Sticky alabaster bar: serif wordmark with cobalt dot, body-coloured links, charcoal partner pill.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-wordmark\">Tether<span class=\"ds-wordmark-dot\"></span></span><a class=\"ds-nav-link\" href=\"#\">Upcoming Sessions</a><a class=\"ds-nav-link\" href=\"#\">For Students</a><a class=\"ds-nav-link\" href=\"#\">For Companies</a><button class=\"ds-nav-cta\">Partner With Us</button></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 4px; height: 64px; padding: 0 20px; background: var(--color-canvas, #faf9f6); border-bottom: 1px solid var(--color-hairline, #e4e4e7); font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; } .ds-wordmark { display: inline-flex; align-items: baseline; gap: 4px; margin-right: auto; font-family: 'Instrument Serif', ui-serif, Georgia, serif; font-size: 30px; line-height: 1; color: var(--color-ink, #111111); } .ds-wordmark-dot { display: inline-block; width: 7px; height: 7px; border-radius: 9999px; background: var(--color-cobalt, #1d4ed8); } .ds-nav-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 14px; font-weight: 500; color: var(--color-body, #3f3f46); text-decoration: none; transition: color 150ms; } .ds-nav-link:hover { color: var(--color-ink, #111111); } .ds-nav-link:focus-visible { outline: 2px solid var(--color-cobalt, #1d4ed8); outline-offset: 3px; } .ds-nav-cta { margin-left: 12px; min-height: 40px; padding: 0 20px; border: none; border-radius: 9999px; background: var(--color-ink, #111111); color: var(--color-on-dark, #faf9f6); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: background-color 200ms; } .ds-nav-cta:hover { background: #2a2a2a; }"
     },
     {
-      "name": "Lanyard Pass",
-      "kind": "card",
-      "refersTo": "pass-card",
-      "description": "Signature hairline paper pass: slot, track band, title, meta, seat cells, action, dashed stub.",
-      "html": "<article class=\"ds-pass\"><div class=\"ds-pass-slot\"><span></span></div><div class=\"ds-pass-band\"></div><div class=\"ds-pass-body\"><h3 class=\"ds-pass-title\">Breaking into AI Engineering: Beyond the Resume</h3><p class=\"ds-pass-meta\">Thu 17 Dec · 6:30 PM · In-person · Islamabad</p><div class=\"ds-seats\"><i class=\"t\"></i><i class=\"t\"></i><i class=\"t\"></i><i class=\"o\"></i><i class=\"o\"></i><i class=\"o\"></i></div><p class=\"ds-pass-meta\"><strong>3 seats left</strong> of 6</p><button class=\"ds-pass-btn\">Reserve Spot</button></div><div class=\"ds-pass-stub\"><span>Sample · next event</span><span>TTH-6797</span></div></article>",
-      "css": ".ds-pass { max-width: 23rem; border: 1px solid var(--color-line-strong, #cbc4b6); background: var(--color-stock, #ffffff); color: var(--color-ink, #141414); font-family: Archivo, ui-sans-serif, system-ui, sans-serif; } .ds-pass-slot { display: flex; height: 36px; align-items: center; justify-content: center; } .ds-pass-slot span { width: 48px; height: 8px; border: 1px solid var(--color-line-strong, #cbc4b6); border-radius: 9999px; background: var(--color-paper, #faf9f6); } .ds-pass-band { height: 8px; border-top: 1px solid var(--color-line-strong, #cbc4b6); border-bottom: 1px solid var(--color-line-strong, #cbc4b6); background: var(--color-accent, #b08a2e); } .ds-pass-body { padding: 16px 20px 16px; } .ds-pass-title { margin: 0; font-size: 23px; font-weight: 600; line-height: 1.18; letter-spacing: -0.015em; } .ds-pass-meta { margin: 10px 0 0; font-size: 13px; color: var(--color-slate, #5e5a54); font-variant-numeric: tabular-nums; } .ds-pass-meta strong { color: var(--color-ink, #141414); font-weight: 600; } .ds-seats { display: grid; grid-template-columns: repeat(20, 8px); gap: 3px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--color-line, #e2ddd3); } .ds-seats i { aspect-ratio: 1; } .ds-seats .t { background: var(--color-ghost, #ebe7df); } .ds-seats .o { background: var(--color-accent, #b08a2e); } .ds-pass-btn { width: 100%; margin-top: 20px; min-height: 48px; border: 1px solid var(--color-accent, #b08a2e); border-radius: 3px; background: var(--color-accent, #b08a2e); color: var(--color-ink, #141414); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; transition: background-color 200ms, color 200ms; } .ds-pass-btn:hover { background: var(--color-ink, #141414); border-color: var(--color-ink, #141414); color: var(--color-paper, #faf9f6); } .ds-pass-btn:focus-visible { outline: 2px solid var(--color-ink, #141414); outline-offset: 3px; } .ds-pass-stub { display: flex; justify-content: space-between; gap: 12px; padding: 10px 20px; border-top: 1px dashed var(--color-line-strong, #cbc4b6); font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-slate, #5e5a54); font-variant-numeric: tabular-nums; }"
+      "name": "Seats Left Chip",
+      "kind": "chip",
+      "refersTo": "seats-scarce",
+      "description": "Plain count while more than 5 seats remain; amber pill with Amber Ink text at 5 or fewer.",
+      "html": "<p class=\"ds-seats\"><b>18</b> of 30 spots left</p><p class=\"ds-seats-scarce\"><span class=\"ds-seats-dot\"></span>Only 3 of 25 spots left</p>",
+      "css": ".ds-seats { margin: 0 0 12px; font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; font-size: 14px; color: var(--color-meta, #52525b); font-variant-numeric: tabular-nums; } .ds-seats b { font-weight: 600; color: var(--color-ink, #111111); } .ds-seats-scarce { display: inline-flex; align-items: center; gap: 8px; margin: 0; padding: 4px 12px; border: 1px solid rgb(217 119 6 / 0.5); border-radius: 9999px; background: var(--color-amber-soft, #fef3c7); color: var(--color-amber-ink, #92400e); font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; font-size: 13px; font-weight: 600; white-space: nowrap; } .ds-seats-dot { width: 6px; height: 6px; border-radius: 9999px; background: var(--color-amber, #d97706); }"
     },
     {
-      "name": "Speaker Badge",
+      "name": "Speaker Chip",
+      "kind": "chip",
+      "refersTo": "speaker-chip",
+      "description": "Initials circle with the insider's name and role.",
+      "html": "<div class=\"ds-speaker\"><span class=\"ds-speaker-initials\">HQ</span><p class=\"ds-speaker-text\"><b>Hamza Qureshi</b><span>ML Engineer, Neshum Labs</span></p></div>",
+      "css": ".ds-speaker { display: flex; align-items: center; gap: 12px; font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; } .ds-speaker-initials { display: grid; place-items: center; width: 36px; height: 36px; flex-shrink: 0; border: 1px solid var(--color-hairline, #e4e4e7); border-radius: 9999px; background: var(--color-surface, #ffffff); font-size: 12px; font-weight: 600; letter-spacing: 0.025em; color: var(--color-ink, #111111); } .ds-speaker-text { margin: 0; font-size: 14px; line-height: 1.375; } .ds-speaker-text b { font-weight: 600; color: var(--color-ink, #111111); } .ds-speaker-text span { display: block; color: var(--color-meta, #52525b); }"
+    },
+    {
+      "name": "Agenda Row",
       "kind": "custom",
-      "refersTo": "company-tag",
-      "description": "Mini hairline badge with track band and initials, beside name, role and company tag.",
-      "html": "<div class=\"ds-badge\"><span class=\"ds-badge-card\"><span class=\"ds-badge-slot\"><i></i></span><span class=\"ds-badge-band\"></span><span class=\"ds-badge-init\">HQ</span></span><div><p class=\"ds-badge-name\">Hamza Qureshi</p><p class=\"ds-badge-role\">ML Engineer <span class=\"ds-tag\">Neelum Labs</span></p></div></div>",
-      "css": ".ds-badge { display: flex; align-items: center; gap: 12px; font-family: Archivo, ui-sans-serif, system-ui, sans-serif; color: var(--color-ink, #141414); } .ds-badge-card { display: flex; flex-direction: column; width: 40px; height: 48px; border: 1px solid var(--color-line-strong, #cbc4b6); background: var(--color-stock, #ffffff); } .ds-badge-slot { display: flex; height: 10px; align-items: center; justify-content: center; } .ds-badge-slot i { width: 12px; height: 3px; border: 1px solid var(--color-line-strong, #cbc4b6); border-radius: 9999px; } .ds-badge-band { height: 6px; border-top: 1px solid var(--color-line-strong, #cbc4b6); border-bottom: 1px solid var(--color-line-strong, #cbc4b6); background: var(--color-accent, #b08a2e); } .ds-badge-init { display: grid; flex: 1; place-items: center; font-size: 12px; font-weight: 600; letter-spacing: -0.02em; } .ds-badge-name { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.25; } .ds-badge-role { margin: 4px 0 0; font-size: 13px; color: var(--color-slate, #5e5a54); } .ds-tag { margin-left: 6px; padding: 1px 6px; border: 1px solid var(--color-line, #e2ddd3); background: var(--color-stock, #ffffff); color: var(--color-ink, #141414); font-size: 12px; font-weight: 500; }"
+      "refersTo": "agenda-row",
+      "description": "Signature hairline programme row; hover turns it white with a 3px cobalt left edge.",
+      "html": "<ol class=\"ds-agenda\"><li><article class=\"ds-row\"><div class=\"ds-row-when\"><span class=\"ds-row-day\">17</span> <b>Dec</b><p>Thu, 6:30 PM</p></div><div class=\"ds-row-what\"><h3>Breaking into AI Engineering: Beyond the Resume</h3><p>What ML teams in Pakistan actually screen for.</p></div></article></li></ol>",
+      "css": ".ds-agenda { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--color-hairline, #e4e4e7); font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; } .ds-agenda li { border-bottom: 1px solid var(--color-hairline, #e4e4e7); } .ds-row { position: relative; display: grid; grid-template-columns: 1fr 2fr; gap: 32px; padding: 40px 20px; transition: background-color 200ms; } .ds-row::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 3px; background: var(--color-cobalt, #1d4ed8); opacity: 0; transition: opacity 150ms; } .ds-row:hover { background: var(--color-surface, #ffffff); } .ds-row:hover::before { opacity: 1; } .ds-row-day { font-family: 'Instrument Serif', ui-serif, Georgia, serif; font-size: 40px; line-height: 1; color: var(--color-ink, #111111); } .ds-row-when b { font-size: 15px; font-weight: 600; color: var(--color-ink, #111111); } .ds-row-when p { margin: 8px 0 0; font-size: 14px; color: var(--color-meta, #52525b); } .ds-row-what h3 { margin: 0; font-size: 22px; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; color: var(--color-ink, #111111); } .ds-row-what p { margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: var(--color-body, #3f3f46); }"
+    },
+    {
+      "name": "Ticket Confirmation",
+      "kind": "card",
+      "refersTo": "ticket",
+      "description": "RSVP confirmation: alabaster ticket with a dashed perforation, attendee and serif seat number.",
+      "html": "<div class=\"ds-ticket\"><div class=\"ds-ticket-top\"><p class=\"ds-ticket-title\">Breaking into AI Engineering</p><p class=\"ds-ticket-meta\">Thu 17 Dec, 6:30 PM · In-person, Islamabad</p></div><div class=\"ds-ticket-perf\"></div><div class=\"ds-ticket-body\"><div><span class=\"ds-ticket-label\">Attendee</span><b>Ayesha Khan</b></div><div style=\"text-align:right\"><span class=\"ds-ticket-label\">Seat</span><span class=\"ds-ticket-seat\">23</span></div></div></div>",
+      "css": ".ds-ticket { border: 1px solid var(--color-hairline, #e4e4e7); border-radius: 12px; background: var(--color-canvas, #faf9f6); font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; } .ds-ticket-top { padding: 20px; } .ds-ticket-title { margin: 0; font-family: 'Instrument Serif', ui-serif, Georgia, serif; font-size: 24px; line-height: 1.15; color: var(--color-ink, #111111); } .ds-ticket-meta { margin: 8px 0 0; font-size: 14px; color: var(--color-body, #3f3f46); } .ds-ticket-perf { border-top: 1px dashed #c4c4c9; } .ds-ticket-body { display: grid; grid-template-columns: 1fr auto; gap: 24px; padding: 20px; } .ds-ticket-label { display: block; font-size: 12px; font-weight: 500; color: var(--color-meta, #52525b); } .ds-ticket-body b { font-size: 17px; font-weight: 600; color: var(--color-ink, #111111); } .ds-ticket-seat { font-family: 'Instrument Serif', ui-serif, Georgia, serif; font-size: 36px; line-height: 1; color: var(--color-ink, #111111); font-variant-numeric: tabular-nums; }"
     }
   ],
   "narrative": {
-    "northStar": "The Badge Table on Good Paper",
-    "overview": "Tether reads like a well-made printed programme laid on the registration table of a small event: warm off-white paper, deep charcoal ink, generous whitespace, and every structure drawn with a 1px warm hairline rather than a shadow. The page is a ruled sheet. Sections, columns and rows are separated by hairlines that run to the container edges, and on desktop the 78rem column carries hairline side rules so the whole page sits inside a printed frame.\n\nThe event objects are paper too. The lanyard pass, the speaker badges, the seat grid and the printed confirmation pass are hairline-drawn white card stock on the warm page, with punched slots and clips drawn as hollow hairline lozenges. One muted mustard ochre is the only colour in the system. It marks what to do next (the primary action, the active filter, open seats on the next-event pass, the seat number on a printed pass) and identifies tracks through print treatment rather than hue.\n\nType is one family, Archivo, at normal width: semibold for headings and actions, medium for small labels and numerals, regular for reading. Display sizes are large and tight; everything else is calm. Motion is limited to the pass settling on its lanyard, the confirmation pass printing out of its slot, and dialogs rising into place.",
+    "northStar": "The Printed Programme",
+    "overview": "Tether reads like the programme of a small, well-run conference set by a careful publisher: an editorial statement in a large serif, then a hairline-ruled agenda of rooms, each naming what you leave with, who is in the room, and how many seats remain. Warm alabaster paper, charcoal ink, one cobalt for action. The page is calm and dense with fact rather than decoration.\n\nDepth comes from paper against paper: white surfaces lifted off the alabaster canvas by a single 1px hairline, never by shadow. Display type is Instrument Serif with italics doing the rhythmic work a second colour would do elsewhere; everything functional is Plus Jakarta Sans. One block inverts to charcoal, the companies panel, so the two audiences read as two tones of the same sheet.\n\nThe system rejects the SaaS card grid and the three-column event-card layout: sessions are rows in a programme, not tiles.",
     "keyCharacteristics": [
-      "Warm off-white paper ground, white card stock for passes, inputs and dialogs, a warm wash for recessed bands.",
-      "1px warm hairlines carry all structure; there are no drop shadows anywhere.",
-      "One mustard ochre, always under charcoal text, never as text.",
-      "Archivo at normal width; semibold headings, medium labels; no wide or black cuts.",
-      "Square paper objects; only controls get a 3px corner, only filter chips are pills."
+      "Alabaster canvas, white raised surfaces, charcoal type, a single cobalt action colour.",
+      "Hairlines (1px #E4E4E7) are the only structure; no shadows anywhere.",
+      "Serif display with italic phrases for rhythm; sans for all UI and body.",
+      "Amber appears only when seats are scarce.",
+      "A publication column (64rem) with 96px between sections.",
+      "Motion is limited to short colour and edge transitions and one dialog rise."
     ],
     "rules": [
-      { "name": "The One Ochre Rule", "body": "Ochre is the only hue. A new track, state or emphasis gets a print treatment of ochre (solid, hairline stripe, dot screen) or a charcoal treatment, never a new colour.", "section": "colors" },
-      { "name": "The Ochre Under Ink Rule", "body": "Ochre is a fill, never a foreground. Text, icons and numerals on ochre are charcoal; ochre never sets text on paper or stock.", "section": "colors" },
-      { "name": "The Normal Width Rule", "body": "Archivo stays at normal width. Headings are 600, labels and numerals 500, reading text 400. No wide stretch, no 800/900 cuts.", "section": "typography" },
-      { "name": "The Uppercase Belongs to the Stub Rule", "body": "Uppercase tracked text lives on the pass stub (and the short month/weekday under a date numeral). It is not used as a label above headings.", "section": "typography" },
-      { "name": "The Hairline Not Shadow Rule", "body": "Separation is a 1px warm line or a tone step. No box-shadow, no glow, no gradient fill on any surface. The only gradients are the repeating stripe and dot screens that print the product and business track bands.", "section": "elevation" }
+      { "name": "The Scarcity-Only Amber Rule", "body": "Amber means \"few seats left\" (5 or fewer) and nothing else. The amber hue marks only the dot and border; text on the amber wash is always Amber Ink (#92400E), because #D97706 on #FEF3C7 fails contrast (about 2.9:1).", "section": "colors" },
+      { "name": "The One Blue Rule", "body": "Cobalt is the only chromatic action colour. Secondary actions are charcoal, outline or underlined text links, never a second hue.", "section": "colors" },
+      { "name": "The 6.3 Floor Rule", "body": "Measured text contrast never drops below 6.3:1 (the amber chip, the lowest pair, is 6.4:1; white on cobalt 6.7:1; graphite meta on canvas about 7.3:1). Placeholder hints (#71717A, about 4.8:1) are the only exception and never carry required information.", "section": "colors" },
+      { "name": "The Italic Rhythm Rule", "body": "Display and headline lines italicise one phrase (\"career fairs\", \"in the room\", \"Students\", \"cohorts\") to give cadence. Never italicise a whole headline, and never fake a bold serif: Instrument Serif ships one weight.", "section": "typography" },
+      { "name": "The No Eyebrow Rule", "body": "No small uppercase labels above headings. A heading stands alone; context goes in the sentence beneath it.", "section": "typography" },
+      { "name": "The Hairline Only Rule", "body": "Structure is drawn with 1px #E4E4E7 rules and borders. If something needs to feel raised, make it white and give it a hairline; never add a shadow.", "section": "elevation" }
     ],
     "dos": [
-      "Do build every surface from paper, stock and wash, separated by 1px `line` or `line-strong` hairlines.",
-      "Do put charcoal text on every ochre fill, and keep ochre to actions, active selection, open seats and track marks.",
-      "Do express a new track or state as an ochre print treatment or a charcoal treatment.",
-      "Do keep headings at 600 and labels at 500, letting size and tight tracking carry hierarchy.",
-      "Do keep paper objects square and give controls the 3px corner.",
-      "Do use tabular figures for dates, seat counts and pass numbers."
+      "Do separate everything with 1px #E4E4E7 hairlines and white-on-alabaster surfaces.",
+      "Do keep cobalt for primary actions and focus; use charcoal, outline or text links for everything secondary.",
+      "Do switch the seats display to the amber pill at 5 or fewer seats, with #92400E text.",
+      "Do italicise one phrase per serif headline for rhythm.",
+      "Do keep sections 96px apart inside the 64rem column.",
+      "Do keep transitions to 150–200ms colour, opacity and edge changes; the dialog rise is the only movement, and reduced-motion collapses all of it.",
+      "Do measure every new text pair at 6.3:1 or better."
     ],
     "donts": [
-      "Don't use ochre as text or as an icon colour on paper; it is about 3:1.",
-      "Don't add drop shadows, glows, gradient fills or dark sections.",
-      "Don't introduce a second accent hue.",
-      "Don't use Archivo's wide widths or 800/900 weights.",
-      "Don't set uppercase tracked labels above headings; uppercase is for the pass stub."
+      "Don't use box shadows, glows or offset shadows.",
+      "Don't use amber for anything except seat scarcity, and don't set text in #D97706.",
+      "Don't put eyebrow or kicker labels above headings.",
+      "Don't lay sessions out as a card grid; they are hairline agenda rows.",
+      "Don't introduce a second action hue, or faux-bold the serif.",
+      "Don't animate layout, scroll-reveal sections or add entrance choreography."
     ]
   }
 }
