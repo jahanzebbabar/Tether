@@ -1,0 +1,127 @@
+// Sample line-up for the MVP. Every person, company and event below is
+// fictional placeholder content. Replace it with the real schedule before launch.
+
+export type Track = 'eng' | 'product' | 'business'
+
+export const TRACKS: Record<Track, { label: string; short: string }> = {
+  eng: { label: 'Engineering & AI', short: 'Eng & AI' },
+  product: { label: 'Product & Design', short: 'Product & Design' },
+  business: { label: 'Business & Growth', short: 'Business & Growth' },
+}
+
+export type Insider = {
+  name: string
+  role: string
+  company: string
+}
+
+export type TetherEvent = {
+  id: string
+  track: Track
+  title: string
+  date: string // display date
+  time: string
+  format: 'in-person' | 'live'
+  venue: string
+  seats: number
+  taken: number
+  insiders: Insider[]
+}
+
+export const EVENTS: TetherEvent[] = [
+  {
+    id: 'ai-beyond-resume',
+    track: 'eng',
+    title: 'Breaking into AI Engineering: Beyond the Resume',
+    date: 'Thu 17 Dec',
+    time: '6:30 PM',
+    format: 'in-person',
+    venue: 'Islamabad',
+    seats: 40,
+    taken: 33,
+    insiders: [
+      { name: 'Hamza Qureshi', role: 'ML Engineer', company: 'Neelum Labs' },
+      { name: 'Sana Iqbal', role: 'Applied Scientist', company: 'Qalam Pay' },
+    ],
+  },
+  {
+    id: 'portfolio-hiring-managers',
+    track: 'product',
+    title: 'Your First Product Portfolio: What Hiring Managers Actually Read',
+    date: 'Sat 19 Dec',
+    time: '8:00 PM',
+    format: 'live',
+    venue: 'Live session',
+    seats: 60,
+    taken: 41,
+    insiders: [
+      { name: 'Mahnoor Raza', role: 'Senior Product Designer', company: 'Pinwheel Studio' },
+      { name: 'Omer Farooq', role: 'Group Product Manager', company: 'Tarseel' },
+    ],
+  },
+  {
+    id: 'growth-rupee-budget',
+    track: 'business',
+    title: 'Growth Marketing on a Rupee Budget',
+    date: 'Tue 22 Dec',
+    time: '6:00 PM',
+    format: 'in-person',
+    venue: 'Islamabad',
+    seats: 35,
+    taken: 30,
+    insiders: [
+      { name: 'Zainab Malik', role: 'Head of Growth', company: 'Saffron Grid' },
+      { name: 'Danish Khan', role: 'Founder', company: 'Kahwa Commerce' },
+    ],
+  },
+  {
+    id: 'payment-rails-backend',
+    track: 'eng',
+    title: 'Backend at Scale: What Payment Rails Teach You',
+    date: 'Sun 10 Jan',
+    time: '7:00 PM',
+    format: 'live',
+    venue: 'Live session',
+    seats: 80,
+    taken: 52,
+    insiders: [{ name: 'Bilal Akhtar', role: 'Staff Engineer', company: 'Qalam Pay' }],
+  },
+  {
+    id: 'ux-research-bilingual',
+    track: 'product',
+    title: 'UX Research in Urdu and English: Designing for Real Users',
+    date: 'Thu 14 Jan',
+    time: '6:30 PM',
+    format: 'in-person',
+    venue: 'Islamabad',
+    seats: 30,
+    taken: 12,
+    insiders: [
+      { name: 'Hira Javed', role: 'UX Researcher', company: 'Barakah Health' },
+      { name: 'Aleena Shah', role: 'Design Lead', company: 'Neelum Labs' },
+    ],
+  },
+  {
+    id: 'intern-to-associate-vc',
+    track: 'business',
+    title: 'From Intern to Associate: Breaking into Startups & Venture',
+    date: 'Sat 16 Jan',
+    time: '5:00 PM',
+    format: 'in-person',
+    venue: 'Islamabad',
+    seats: 40,
+    taken: 38,
+    insiders: [
+      { name: 'Usman Tariq', role: 'Associate', company: 'Kohsar Ventures' },
+      { name: 'Rabia Anwar', role: 'Operations Lead', company: 'Tarseel' },
+    ],
+  },
+]
+
+export const seatsLeft = (e: TetherEvent) => Math.max(0, e.seats - e.taken)
+
+export const formatLabel = (e: TetherEvent) =>
+  e.format === 'in-person' ? `In-person · ${e.venue}` : 'Live session'
+
+// Replace with Tether's real Instagram profile.
+export const INSTAGRAM_URL = 'https://www.instagram.com/'
