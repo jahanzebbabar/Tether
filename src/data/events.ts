@@ -25,6 +25,7 @@ export type TetherEvent = {
   venue: string
   seats: number
   taken: number
+  takeaway: string
   insiders: Insider[]
 }
 
@@ -37,8 +38,9 @@ export const EVENTS: TetherEvent[] = [
     time: '6:30 PM',
     format: 'in-person',
     venue: 'Islamabad',
-    seats: 40,
-    taken: 33,
+    seats: 30,
+    taken: 22,
+    takeaway: 'What ML teams in Pakistan actually screen for, which portfolio projects get a second look, and how to talk about models you shipped, not courses you finished.',
     insiders: [
       { name: 'Hamza Qureshi', role: 'ML Engineer', company: 'Neelum Labs' },
       { name: 'Sana Iqbal', role: 'Applied Scientist', company: 'Qalam Pay' },
@@ -52,8 +54,9 @@ export const EVENTS: TetherEvent[] = [
     time: '8:00 PM',
     format: 'live',
     venue: 'Live session',
-    seats: 60,
-    taken: 41,
+    seats: 40,
+    taken: 21,
+    takeaway: 'Bring a case study and leave with a hiring manager’s read on it: what to cut, what to lead with, and how to show your thinking in five minutes.',
     insiders: [
       { name: 'Mahnoor Raza', role: 'Senior Product Designer', company: 'Pinwheel Studio' },
       { name: 'Omer Farooq', role: 'Group Product Manager', company: 'Tarseel' },
@@ -69,6 +72,7 @@ export const EVENTS: TetherEvent[] = [
     venue: 'Islamabad',
     seats: 35,
     taken: 30,
+    takeaway: 'How local startups find their first 10,000 users without paid ads: WhatsApp communities, campus ambassadors and referral loops that actually convert.',
     insiders: [
       { name: 'Zainab Malik', role: 'Head of Growth', company: 'Saffron Grid' },
       { name: 'Danish Khan', role: 'Founder', company: 'Kahwa Commerce' },
@@ -82,8 +86,9 @@ export const EVENTS: TetherEvent[] = [
     time: '7:00 PM',
     format: 'live',
     venue: 'Live session',
-    seats: 80,
-    taken: 52,
+    seats: 40,
+    taken: 14,
+    takeaway: 'Idempotency, retries and reconciliation explained through real payment failures, and the backend fundamentals interviewers probe in system design rounds.',
     insiders: [{ name: 'Bilal Akhtar', role: 'Staff Engineer', company: 'Qalam Pay' }],
   },
   {
@@ -94,8 +99,9 @@ export const EVENTS: TetherEvent[] = [
     time: '6:30 PM',
     format: 'in-person',
     venue: 'Islamabad',
-    seats: 30,
-    taken: 12,
+    seats: 25,
+    taken: 13,
+    takeaway: 'Running interviews in Urdu and English, recruiting real users on a student budget, and turning field notes into decisions a product team will act on.',
     insiders: [
       { name: 'Hira Javed', role: 'UX Researcher', company: 'Barakah Health' },
       { name: 'Aleena Shah', role: 'Design Lead', company: 'Neelum Labs' },
@@ -109,8 +115,9 @@ export const EVENTS: TetherEvent[] = [
     time: '5:00 PM',
     format: 'in-person',
     venue: 'Islamabad',
-    seats: 40,
-    taken: 38,
+    seats: 30,
+    taken: 28,
+    takeaway: 'What associates actually do all week, how to write an investment memo as a student, and the internship paths that lead into startups and venture.',
     insiders: [
       { name: 'Usman Tariq', role: 'Associate', company: 'Kohsar Ventures' },
       { name: 'Rabia Anwar', role: 'Operations Lead', company: 'Tarseel' },
@@ -121,7 +128,7 @@ export const EVENTS: TetherEvent[] = [
 export const seatsLeft = (e: TetherEvent) => Math.max(0, e.seats - e.taken)
 
 export const formatLabel = (e: TetherEvent) =>
-  e.format === 'in-person' ? `In-person · ${e.venue}` : 'Live session'
+  e.format === 'in-person' ? `In-Person • ${e.venue}` : 'Live Session • Online'
 
-// Replace with Tether's real Instagram profile.
-export const INSTAGRAM_URL = 'https://www.instagram.com/'
+// Set to Tether's real Instagram profile URL; the footer shows a placeholder until then.
+export const INSTAGRAM_URL: string | null = null

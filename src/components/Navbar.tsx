@@ -1,22 +1,16 @@
 import { useEffect, useState } from 'react'
 import { ArrowRight, Menu, X } from 'lucide-react'
-import { btn, cx, Wordmark } from './ui'
+import { btn, container, cx, Wordmark } from './ui'
 
 export type Section = 'events' | 'students' | 'companies'
 
 const LINKS: { id: Section; label: string }[] = [
-  { id: 'events', label: 'Events' },
+  { id: 'events', label: 'Upcoming Sessions' },
   { id: 'students', label: 'For Students' },
   { id: 'companies', label: 'For Companies' },
 ]
 
-export function Navbar({
-  onNavigate,
-  onPartner,
-}: {
-  onNavigate: (s: Section) => void
-  onPartner: () => void
-}) {
+export function Navbar({ onNavigate, onPartner }: { onNavigate: (s: Section) => void; onPartner: () => void }) {
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
@@ -32,9 +26,9 @@ export function Navbar({
   }
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-paper">
-      <nav aria-label="Main" className="mx-auto flex h-16 max-w-[78rem] items-center gap-3 px-4 sm:px-6 lg:px-8">
-        <a href="#top" className="mr-auto inline-flex min-h-11 items-center rounded-[2px]" aria-label="Tether, back to top">
+    <header className="sticky top-0 z-40 border-b border-hairline bg-canvas">
+      <nav aria-label="Main" className={cx(container, 'flex h-16 items-center gap-2')}>
+        <a href="#top" className="mr-auto inline-flex min-h-11 items-center" aria-label="Tether, back to top">
           <Wordmark />
         </a>
 
@@ -47,7 +41,7 @@ export function Navbar({
                   e.preventDefault()
                   go(l.id)
                 }}
-                className="rounded-[3px] px-3 py-2 text-[15px] font-medium hover:underline"
+                className="inline-flex min-h-11 items-center px-3 text-[14px] font-medium text-body transition-colors hover:text-ink"
               >
                 {l.label}
               </a>
@@ -55,19 +49,9 @@ export function Navbar({
           ))}
         </ul>
 
-        <button type="button" onClick={onPartner} className={cx(btn.secondary, 'max-lg:hidden ml-3 min-h-11')}>
+        <button type="button" onClick={onPartner} className={cx(btn.dark, 'min-h-10 px-5 text-[14px] md:ml-3')}>
           Partner With Us
         </button>
-        <a
-          href="#events"
-          onClick={(e) => {
-            e.preventDefault()
-            go('events')
-          }}
-          className={cx(btn.primary, 'min-h-11 px-4 max-[359px]:hidden')}
-        >
-          Join Next Event
-        </a>
 
         <button
           type="button"
@@ -75,42 +59,30 @@ export function Navbar({
           aria-controls="mobile-menu"
           aria-label={open ? 'Close menu' : 'Open menu'}
           onClick={() => setOpen((o) => !o)}
-          className="grid size-11 cursor-pointer place-items-center rounded-[3px] border border-line-strong lg:hidden"
+          className="grid size-11 cursor-pointer place-items-center rounded-full text-ink transition-colors hover:bg-surface md:hidden"
         >
           {open ? <X className="size-5" strokeWidth={1.75} /> : <Menu className="size-5" strokeWidth={1.75} />}
         </button>
       </nav>
 
       {open && (
-        <div id="mobile-menu" className="border-t border-line bg-paper lg:hidden">
-          <ul className="mx-auto max-w-[78rem] px-4 sm:px-6">
+        <div id="mobile-menu" className="border-t border-hairline bg-canvas md:hidden">
+          <ul className={cx(container, 'py-2')}>
             {LINKS.map((l) => (
-              <li key={l.id} className="border-b border-line md:hidden">
+              <li key={l.id} className="border-b border-hairline last:border-b-0">
                 <a
                   href={`#${l.id}`}
                   onClick={(e) => {
                     e.preventDefault()
                     go(l.id)
                   }}
-                  className="flex min-h-14 items-center justify-between text-[19px] font-semibold"
+                  className="flex min-h-14 items-center justify-between font-serif text-[24px] text-ink"
                 >
                   {l.label}
-                  <ArrowRight className="size-5" strokeWidth={1.75} />
+                  <ArrowRight className="size-5 text-meta" strokeWidth={1.5} aria-hidden />
                 </a>
               </li>
             ))}
-            <li className="py-4">
-              <button
-                type="button"
-                onClick={() => {
-                  setOpen(false)
-                  onPartner()
-                }}
-                className={cx(btn.secondary, 'w-full')}
-              >
-                Partner With Us
-              </button>
-            </li>
           </ul>
         </div>
       )}

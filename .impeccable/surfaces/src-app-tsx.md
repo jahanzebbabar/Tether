@@ -7,30 +7,30 @@ related_targets: ["index.html"]
 
 # Landing page (single-page MVP)
 
-Scope: the whole Tether MVP page: navbar, hero, events + RSVP modal, students/companies split, partner modal, waitlist footer. Mode: **Persuade**.
+Scope: the whole Tether MVP page: top bar, hero, credibility strip, session agenda with RSVP modal, students/companies split, partner modal, waitlist footer. Mode: **Persuade**.
 
-Audience: Pakistani university students on phones from Instagram (primary, 375px first); company insiders/hiring teams (secondary). Action: Reserve Spot on a niche event; secondary: Partner With Us. Proof: none real yet: events, insiders and companies are fictional placeholders, never presented as real partners or metrics.
+Audience: Pakistani university students on phones from Instagram (primary, 375px first); company insiders and hiring teams (secondary). Action: Reserve Spot on a session; secondary: Partner With Us / Apply to Host. Proof: none real yet. Sessions, insiders and companies are fictional placeholders, labelled as a sample line-up and never presented as real partners or metrics.
 
-Memorable moment: submitting the RSVP prints the student's own lanyard pass with their name, event, track band and seat cell.
+Memorable moment: the agenda reads like a curated conference schedule, and an RSVP returns a ticket-style confirmation with the student's name and seat.
 
-Unresolved: form backend destination, deploy target, real events.
+Unresolved: form backend destination, deploy target, real sessions, real Instagram handle.
 
 ## Direction contract
 
-THESIS: The page is the event's badge table: insiders appear as speaker badges and an RSVP prints your pass. It refuses the category default of a centred hero over a grid of rounded event cards with gradient glow.
+THESIS: Tether as a curated publication's programme: an editorial statement, then a hairline-ruled agenda of small rooms. It refuses the generic SaaS card grid and the 3-column event-card layout.
 
-OWN-WORLD: Warm editorial community (user-pinned 2026-12-02, replacing the original lime/ink material): warm off-white paper (#FAF9F6) with white stock (#FFFFFF) for passes and dialogs, deep charcoal ink (#141414), warm-grey secondary text (#5E5A54), 1px warm hairlines (#E2DDD3, stronger #CBC4B6) and no drop shadows. One muted mustard ochre (#B08A2E) is the only colour: it fills primary actions, open seats on the next-event pass, the active filter and track marks, always under charcoal text, never as text. Archivo at normal width, semibold for headings and medium for labels; no wide or black weights. Passes and speaker badges stay as hairline paper objects; tracks are one ochre in three print treatments (solid, hairline stripe, dots). No dark sections, glows or gradients.
+OWN-WORLD: Warm Alabaster canvas (#FAF9F6), white (#FFFFFF) elevated surfaces and modals, Deep Charcoal (#111111) headings, Slate Charcoal (#3F3F46) body, Warm Graphite (#52525B) metadata, Deep Cobalt (#1D4ED8, hover #1E40AF) primary actions with white text, amber only for seat scarcity (#D97706 mark on #FEF3C7, text #92400E for contrast), 1px #E4E4E7 hairlines and no drop shadows. Instrument Serif for display, with italics for rhythm; Plus Jakarta Sans for UI and body. Speaker chips are initials circles. Contained at max-w-5xl with py-24 between sections.
 
-STORY: A student sees the gap (career fairs give you brochures, Tether gives you the person), finds their niche track, sees who is in the room and how many seats are left, and reserves in under a minute. A company sees pre-filtered, high-intent talent and partners.
+STORY: A student reads the statement (careers are built in the room, not at fairs), scans the agenda by track, sees the takeaway, the insider and the spots left, and reserves in under a minute. A company sees the charcoal block (pre-filtered talent, 60-minute high-signal format, zero recruiting noise) and applies to host.
 
-FIRST VIEWPORT: Mobile: wordmark and menu; headline in semibold Archivo at about 40px across the full width; a one-line subhead; then the next event's hanging pass (lanyard strap from the top edge, track band, title, two insider badges, seat cells, full-width ochre Reserve Spot) starting above the fold. Desktop: headline in the left 7 columns, the hanging pass in the right 5; Explore/Partner CTAs under the headline; the proof strip ruled beneath.
+FIRST VIEWPORT: Desktop: a sticky top bar (serif Tether wordmark with a cobalt dot; Upcoming Sessions / For Students / For Companies; a charcoal Partner With Us button). The serif headline at md:text-7xl sits across about eight columns, the left/centre statement, with a sub-paragraph, a cobalt Browse Upcoming Sessions button and an underlined "Host a session with your team →" link. A narrow right-margin note names the next session with its spots left and a "Reserve a spot" link. The hairline credibility strip closes the viewport. Mobile: the headline at text-5xl, then the sub, the CTA and the link; the margin note follows below.
 
-FORM: Tech-meetup lanyard pass and badge system, position 5 of 7 on my grounded list (assigned by the roll); seed:db7fb6ad7ddc1b39. Signature interaction: RSVP confirmation prints the pass (it slides out of a slot), with name, event, band and seat. Motion grammar: a short ease-out settle for the pass (6px, no sway); nothing else performs.
+FORM: seed: none (pinned). The user's words: "Completely redesign the existing Tether MVP frontend from scratch... editorial, high-craft community design system inspired by Leland, Luma, and Stripe Press", "Render events as structured editorial agenda rows (like Luma / conference schedules) separated by 1px hairlines", "Two-Tone Editorial Split", "instant ticket-style confirmation state". Signature interaction: agenda row hover shifts to white with a sharp cobalt left edge; tabs filter the agenda. Motion grammar: 150–200ms colour and edge transitions plus the dialog rising in; nothing else performs.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 
 ## Recorded adaptations
 
-- Mobile headline renders at ~40px (clamp 2.5rem / 10.6vw), not ~44px: at 375×812, the primary Instagram viewport, 44px pushes Reserve Spot below the fold once both insider speaker badges are shown. Keeping the working action in the first screen wins.
-- Mobile strap is a short stub above the clip rather than running from the header rule: on phones the thesis column stacks above the pass, so a full strap would cross the headline. Its printed TETHER lettering is shown only from `sm` up, where whole letters fit.
-- Passes and dialogs sit on white stock (#FFFFFF) against the #FAF9F6 paper; no surface carries a shadow.
+- Scarcity text uses #92400E on #FEF3C7 (about 7:1). The brief's #D97706 is only about 2.9:1 on that surface, so it marks the dot and border, keeping the brief's own zero-low-contrast rule.
+- Instrument Serif ships in a single weight, so the "bold serif" wordmark is set at a larger regular size rather than faux-bolded.
+- Sample sessions are sized at 25–40 seats so the credibility strip's "25–40 seats per room" stays true of what the page shows.
